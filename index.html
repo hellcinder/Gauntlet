@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gauntlet: Mythological Heroes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1 class="title">⚔️ GAUNTLET: MYTHOLOGICAL HEROES ⚔️</h1>
+        
+        <div class="character-select" id="characterSelect">
+            <div class="character-card" data-character="thor">
+                <h3>🪓 THOR</h3>
+                <p>Axe Warrior</p>
+                <small>High Health • Melee Combat</small>
+            </div>
+            <div class="character-card" data-character="zeus">
+                <h3>⚡ ZEUS</h3>
+                <p>Lightning God</p>
+                <small>Chain Lightning • Area Damage</small>
+            </div>
+            <div class="character-card" data-character="hermes">
+                <h3>🏹 HERMES</h3>
+                <p>Swift Archer</p>
+                <small>Fast • Ranged Attacks</small>
+            </div>
+            <div class="character-card" data-character="agent">
+                <h3>🔫 SECRET AGENT</h3>
+                <p>Modern Warrior</p>
+                <small>Rapid Fire • Tactical</small>
+            </div>
+        </div>
+
+        <div class="ui">
+            <div class="stats">
+                <div class="stat">
+                    <div>Health</div>
+                    <div class="health-bar">
+                        <div class="health-fill" id="healthFill"></div>
+                    </div>
+                </div>
+                <div class="stat">
+                    <div>Score</div>
+                    <div id="score">0</div>
+                </div>
+                <div class="stat">
+                    <div>Level</div>
+                    <div id="level">1</div>
+                </div>
+            </div>
+            <div class="controls">
+                <div>WASD or Arrow Keys: Move</div>
+                <div>SPACE: Attack</div>
+            </div>
+        </div>
+
+        <div class="game-area" id="gameArea">
+            <div class="game-over" id="gameOver" style="display: none;">
+                <div>GAME OVER</div>
+                <div style="font-size: 0.8em; margin: 20px 0;">Final Score: <span id="finalScore">0</span></div>
+                <button onclick="startGame()">Play Again</button>
+            </div>
+        </div>
+
+        <button onclick="startGame()" style="margin-top: 20px;">Start Game</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
